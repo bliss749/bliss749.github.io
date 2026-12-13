@@ -3,63 +3,228 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bliss | Personal Portfolio</title>
+  <title>Bliss | Mechatronics & Electrical Engineering Portfolio</title>
+  <meta name="description" content="Mechatronics & Electrical Engineering student at UCT building resilient infrastructure, clean-tech systems, and community engineering initiatives." />
+  
+  <!-- LinkedIn & Social Preview Metadata -->
+  <meta property="og:title" content="Bliss | Engineering & Clean-Tech Portfolio" />
+  <meta property="og:description" content="Mechatronics & Electrical Engineering student at UCT focused on smart infrastructure, embedded systems, and sustainable energy." />
+  <meta property="og:type" content="website" />
+
   <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --accent-border: #ccfbf1;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      max-width: 780px;
       margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.6;
-      color: #1f2937;
-      background-color: #f9fafb;
+      padding: 48px 20px 64px;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--bg);
     }
+
     header {
-      margin-bottom: 40px;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 24px;
+      margin-bottom: 44px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
     }
-    h1 { margin: 0 0 8px; font-size: 2.2rem; color: #111827; }
-    .subtitle { font-size: 1.1rem; color: #4b5563; margin: 0 0 16px; }
-    nav a {
-      margin-right: 16px;
-      text-decoration: none;
-      color: #2563eb;
-      font-weight: 500;
-    }
-    section { margin-bottom: 40px; }
-    h2 { font-size: 1.4rem; color: #111827; margin-bottom: 12px; }
-    .card {
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 16px;
-    }
-    .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
-    .tag {
+
+    .badge {
       display: inline-block;
-      background: #eff6ff;
-      color: #1d4ed8;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
       padding: 4px 10px;
       border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.35rem;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .subtitle {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      margin: 0 0 20px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+      margin: 0 0 14px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--text-muted);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px -6px rgba(15, 23, 42, 0.08);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: var(--text-main);
+    }
+
+    .card-meta {
       font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag-group {
+      margin-top: 12px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 500;
       margin: 4px 6px 4px 0;
     }
+
     .btn {
       display: inline-block;
-      margin-top: 8px;
-      color: #2563eb;
+      margin-top: 10px;
+      color: var(--accent);
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover {
+      text-decoration: underline;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-pill {
+      display: inline-block;
+      padding: 9px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .contact-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-muted);
     }
   </style>
 </head>
 <body>
 
   <header>
+    <span class="badge">Open to Engineering & Clean-Tech Opportunities</span>
     <h1>Hi, I'm Bliss</h1>
-    <p class="subtitle">Student & Builder • Exploring Technology, Design, and Research</p>
+    <p class="subtitle">Mechatronics & Electrical Engineering Student at UCT • Clean-Tech & Infrastructure Builder</p>
     <nav>
       <a href="#about">About</a>
       <a href="#now">Currently Doing</a>
@@ -69,14 +234,20 @@
   </header>
 
   <section id="about">
-    <h2>About & Interests</h2>
+    <h2>About & What I Enjoy</h2>
     <p>
-      Write 2–3 sentences here about who you are, what you study or work on, and what excites you.
+      I am a Mechatronics and Electrical Engineering student at the University of Cape Town, originally from Limpopo. Growing up in a region shaped by heat and water scarcity sparked my commitment to designing practical, climate-resilient engineering systems that protect the environment and expand economic opportunity.
     </p>
-    <div>
-      <span class="tag">Your Interest 1</span>
-      <span class="tag">Your Interest 2</span>
-      <span class="tag">Your Interest 3</span>
+    <p>
+      I enjoy working from first principles—bridging hardware prototyping, embedded telemetry, and power systems with human-centered leadership, youth mentorship, and clean-technology entrepreneurship.
+    </p>
+    <div class="tag-group">
+      <span class="tag">Clean-Tech & Sustainability</span>
+      <span class="tag">Embedded Systems & IoT</span>
+      <span class="tag">Circuit Design (KiCad)</span>
+      <span class="tag">3D Prototyping (SolidWorks)</span>
+      <span class="tag">MATLAB & Simulink</span>
+      <span class="tag">Community Leadership</span>
     </div>
   </section>
 
@@ -84,37 +255,77 @@
     <h2>What I'm Currently Doing</h2>
     <div class="card">
       <ul>
-        <li><strong>Learning:</strong> Add a skill, course, or topic you are currently studying.</li>
-        <li><strong>Building:</strong> Mention a project or assignment you are working on right now.</li>
-        <li><strong>Exploring:</strong> Share an area you want to collaborate on or get into next.</li>
+        <li><strong>Building:</strong> Prototyping a smart permeable pavement and LoRa-enabled drainage monitoring system using SolidWorks and KiCad 10.0 to track urban stormwater capacity without relying on Wi-Fi.</li>
+        <li><strong>Studying:</strong> Deepening my engineering foundation in signals and systems, electromagnetics, electrical machines, and semiconductor physics at UCT.</li>
+        <li><strong>Exploring:</strong> Where engineering execution meets clean-energy venture building, capital allocation, and scalable green job creation in South Africa.</li>
       </ul>
     </div>
   </section>
 
   <section id="projects">
-    <h2>My Work & Projects</h2>
+    <h2>Selected Projects & Leadership</h2>
 
     <div class="card">
-      <h3>Project Title 1</h3>
-      <p>Describe what you created, the problem it solves, and the tools or methods you used.</p>
-      <a class="btn" href="https://github.com" target="_blank">View Project →</a>
+      <div class="card-header">
+        <h3>Smart Permeable Pavement & Drainage Monitor</h3>
+        <span class="card-meta">KiCad 10.0 • SolidWorks • LoRa</span>
+      </div>
+      <p>
+        Designed a weather-forecast-triggered ultrasonic water-level sensing post integrated into permeable paving bricks for parking lots and sidewalks. Uses low-power LoRa telemetry instead of Wi-Fi to detect blockages early and mitigate urban flood risks.
+      </p>
+      <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">View Repository →</a>
     </div>
 
     <div class="card">
-      <h3>Project Title 2</h3>
-      <p>Describe another project, research paper, design, or initiative you are proud of.</p>
-      <a class="btn" href="https://github.com" target="_blank">View Project →</a>
+      <div class="card-header">
+        <h3>Renewable Energy SCADA Cybersecurity Hardening</h3>
+        <span class="card-meta">Industrial Systems • Risk Analysis</span>
+      </div>
+      <p>
+        Investigated a simulated operational technology (OT) cyber incident on a renewable energy facility and authored an infrastructure hardening strategy to protect grid-connected control systems against unauthorized access.
+      </p>
+      <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">View Case Study →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>Series LRC Inductance & Custom Capacitor Characterization</h3>
+        <span class="card-meta">Instrumentation • Python • Oscilloscope</span>
+      </div>
+      <p>
+        Built and experimentally characterized a custom cylindrical capacitor using an LCR40 analyzer and oscilloscope, and determined series LRC inductance through resonance frequency and linearized phase-shift analysis.
+      </p>
+      <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">View Lab Work →</a>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3>Engineers Without Borders — The Rising Star & Youth Outreach</h3>
+        <span class="card-meta">Project Leadership • Mentorship</span>
+      </div>
+      <p>
+        Led and presented on Engineers Without Borders' <em>The Rising Star</em> initiative at UCT, collaborating with student teams and industry partners while tutoring high school learners to expand access to STEM resources.
+      </p>
+      <a class="btn" href="https://linkedin.com" target="_blank" rel="noopener">Read More on LinkedIn →</a>
     </div>
   </section>
 
   <section id="contact">
     <h2>Connect With Me</h2>
     <p>
-      <a class="btn" href="mailto:youremail@example.com">Email Me</a> •
-      <a class="btn" href="https://linkedin.com" target="_blank">LinkedIn</a> •
-      <a class="btn" href="https://github.com" target="_blank">GitHub</a>
+      Always happy to connect around engineering projects, clean-tech ventures, internships, or community initiatives.
     </p>
+    <div class="contact-links">
+      <a class="contact-pill" href="mailto:youremail@example.com">Email Me</a>
+      <a class="contact-pill" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="contact-pill" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </section>
+
+  <footer>
+    © 2026 Bliss • Hosted on GitHub Pages
+  </footer>
 
 </body>
 </html>
+   
